@@ -1,0 +1,12 @@
+
+SALES DATA ANALYSIS SUMMARY
+
+Total Orders: 1000
+Total Sales: 1038041.51
+Total Profit: 288768.02
+
+Top Category by Sales:
+Electronics (353930.81)
+
+Most Used Ship Mode:
+First Class
